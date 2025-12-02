@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Agenda de Medicação</title>
+    <link rel="stylesheet" href="estilo.css">
+</head>
+<body>
+
+<header>
+    <h1>Agenda de Medicação</h1>
+    <p>Gerencie horários e dosagens</p>
+</header>
+
+<main>
+    <section class="container">
+
+        <h2>Registrar Medicação</h2>
+
+        <form>
+
+            <label for="paciente">Nome do Paciente</label>
+            <input type="text" id="paciente" required placeholder="Ex.: Maria Silva">
+
+            <label for="medicamento">Medicamento</label>
+            <input type="text" id="medicamento" required placeholder="Nome do medicamento">
+
+            <label for="dosagem">Dosagem (mg/ml)</label>
+            <input type="number" id="dosagem" required min="1">
+
+            <label for="horario">Horário</label>
+            <input type="time" id="horario" required>
+
+            <label for="obs">Observações</label>
+            <textarea id="obs" rows="3" placeholder="Algo importante a observar"></textarea>
+
+            <button type="submit">Salvar Agendamento</button>
+
+            <p class="link">
+                <a href="index.html">Sair</a>
+            </p>
+
+        </form>
+
+    </section>
+</main>
+
+</body>
+</html>
