@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Cadastro – Agenda de Medicação</title>
+    <link rel="stylesheet" href="estilo.css">
+</head>
+<body>
+
+<header>
+    <h1>Agenda de Medicação</h1>
+    <p>Crie sua conta</p>
+</header>
+
+<main>
+    <section class="container">
+        <h2>Cadastro</h2>
+
+        <form action="index.html" method="GET">
+
+            <label for="nome">Nome Completo</label>
+            <input type="text" id="nome" required placeholder="Digite seu nome">
+
+            <label for="email">E-mail</label>
+            <input type="email" id="email" required placeholder="seuemail@exemplo.com">
+
+            <label for="senha">Senha</label>
+            <input type="password" id="senha" required minlength="6" placeholder="Crie uma senha">
+
+            <label for="confirmar">Confirmar Senha</label>
+            <input type="password" id="confirmar" required minlength="6" placeholder="Repita a senha">
+
+            <button type="submit">Criar conta</button>
+
+            <p class="link">
+                Já tem conta? <a href="index.html">Entrar</a>
+            </p>
+
+        </form>
+    </section>
+</main>
+
+</body>
+</html>
